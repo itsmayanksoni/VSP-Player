@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Showcase Portfolio</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <nav class="navbar">
+
+    <div class="nav-left">
+        <span class="menu-icon"><i class="fa-solid fa-bars"></i></span>
+        <div class="logo">
+            <i class="fa-solid fa-compact-disc"></i>
+            <span class="logo">VSP</span>
+        </div>
+        
+    </div>
+
+    <div class="nav-center">
+
+        <div class="search-box">
+        <input type="text" placeholder="Search" class="search-bar">
+        <span class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></span>
+        </div>
+       <span class="mic-icon"><i class="fa-solid fa-microphone"></i></span> 
+       
+    </div>
+
+
+    <div class="nav-right">
+        <span class="bell-icon"><i class="fa-regular fa-bell"></i></span>
+        <img src="my photo.jpeg" class="profile">
+
+    </div>
+     </nav>
+
+
+  <div class="mini-sidebar">
+    <div class="mini-item"><i class="fa-solid fa-house"></i><span>Home</span></div>
+    <div class="mini-item"><i class="fa-solid fa-bolt"></i><span>Shorts</span></div>
+    <div class="mini-item"><i class="fa-solid fa-play"></i><span>Subscriptions</span></div>
+    <div class="mini-item"><i class="fa-solid fa-user"></i><span>You</span></div>
+  </div>
+    
+
+  <div class="right">
+   
+ <div class="categories">
+  <span class="active" onclick="setActive(this); filterVideos('all')">All</span>
+  <span onclick="setActive(this); filterVideos('mayank')">Mayank</span>
+  <span onclick="setActive(this); filterVideos('moj with yash')">Moj with Yash</span>
+  <span onclick="setActive(this); filterVideos('game')">Gaming</span>
+  <span onclick="setActive(this); filterVideos('music')">Music</span>
+  <span onclick="setActive(this); filterVideos('comedy')">Comedy</span>
+  <span onclick="setActive(this); filterVideos('carry')">Carryminati</span>
+  <span onclick="setActive(this); filterVideos('bb')">BB ki Vines</span>
+  <span onclick="setActive(this); filterVideos('talk')">Interview</span>
+  <span onclick="setActive(this); filterVideos('coding')">Coding</span>
+  <span onclick="setActive(this); filterVideos('tmkoc')">Tmkoc</span>
+  <span onclick="setActive(this); filterVideos('sourav')">Sourav Joshi</span>
+</div>
+
+
+
+  <div class="video-grid">
+    
+
+        <div class="video-card" data-category="coding"
+onclick="goToVideo('2kCTmlU0RPg', `WAKE UP CALL for 1st, 2nd year students - Know what's your Goal`, `Apna College`, 'profile1.jpg','11M views','1 month ago')">
+          
+    <div class="thumbnail">
+    <img src="https://img.youtube.com/vi/2kCTmlU0RPg/hqdefault.jpg">
+       <div class="overlay"></div>
+    </div>  
+
+
+    <div class="video-info">
+    <img class="channel-logo" src="profile1.jpg">
+
+    <div class="video-text">
+      <h4>WAKE UP CALL for 1st, 2nd year students - Know what's your Goal</h4>
+      <p>Apna College</p>
+      <p>11M views • 1 month ago</p>
+    </div>
+    </div>
+    </div>
+
+
+
+          <div class="video-card" data-category="mayank"
+onclick="goToVideo('NksJhTWFVj8', `When We Meet First Time | CeneMare`, `Cenemare`, 'profile2.jpg','1M views','1 year ago')">
+  <div class="thumbnail">
+    <img src="https://img.youtube.com/vi/NksJhTWFVj8/hqdefault.jpg">
+    <div class="overlay"></div>
+  </div>
+
+  <div class="video-info">
+    <img class="channel-logo" src="profile2.jpg">
+
+    <div class="video-text">
+      <h4>
+          When We Meet First Time | CeneMare</h4>
+      <p>Cenemare</p>
+      <p>1M views • 1 year ago</p>
+    </div>
+  </div>
+  </div>
+
+
+         <div class="video-card" data-category="moj with yash"
+onclick="goToVideo('bOzGPLBunXY', `24 HOUR LIVING IN A CAR CHALLENGE GONE WRONG ?`, `Moj with Yash`, 'profile3.jpg','10M views','1 month ago')">
+
+  <div class="thumbnail">
+    <img src="https://img.youtube.com/vi/bOzGPLBunXY/hqdefault.jpg">
+    <div class="overlay"></div>
+  </div>
+  <div class="video-info">
+    <img class="channel-logo" src="profile3.jpg">
+    <div class="video-text">
+      <h4>
+24 HOUR LIVING IN A CAR CHALLENGE GONE WRONG ?</h4>
+      <p>Moj with Yash</p>
+      <p>10M views • 1 month ago</p>
+    </div>
+  </div>
+</div>
+
+
+
+
+          <div class="video-card"
+           data-category="Gaming" data-category="game"
+onclick="goToVideo('F5W1G5Qbti0', `THE END OF TOMMY MAFIA | TECHNO GAMERZ GTA V GAMEPLAY #167`, `Techno Gamerz`, 'profile4.jpg','49M views','2 month ago')">
+
+  <div class="thumbnail">
+    <img src="https://img.youtube.com/vi/F5W1G5Qbti0/hqdefault.jpg">
+    <div class="overlay"></div>
+  </div>
+  <div class="video-info">
+    <img class="channel-logo" src="profile4.jpg">
+    <div class="video-text">
+      <h4>
+THE END OF TOMMY MAFIA | TECHNO GAMERZ GTA V GAMEPLAY #167</h4>
+      <p>Techno Gamerz</p>
+      <p>49M views • 2 month ago</p>
+    </div>
+  </div>
+</div>
+
+
+          <div class="video-card" data-category="music"
+onclick="goToVideo('GX9x62kFsVU', `Gehra Hua | Dhurandhar | Ranveer Singh, Sara Arjun, Shashwat Sachdev, Arijit Singh, Irshad Kamil`, `Saregama Music`, 'profile5.jpg','309M views','4 month ago')">
+  <div class="thumbnail">
+    <img src="https://img.youtube.com/vi/GX9x62kFsVU/hqdefault.jpg">
+    <div class="overlay"></div>
+  </div>
+  <div class="video-info">
+    <img class="channel-logo" src="profile5.jpg">
+    <div class="video-text">
+      <h4>Gehra Hua | Dhurandhar | Ranveer Singh, Sara Arjun, Shashwat Sachdev, Arijit Singh, Irshad Kamil</h4>
+      <p>Saregama Music</p>
+      <p>309M views • 4 month ago</p>
+    </div>
+  </div>
+  </div>
+
+
+          <div class="video-card" data-category="comedy"
+onclick="goToVideo('LhpZJwUboeI', `Samay Raina - STILL ALIVE (Full Special)`, `Samay Raina`, 'profile6.jpg','60M views','14 days ago')">
+
+
+  <div class="thumbnail">
+    <img src="https://img.youtube.com/vi/LhpZJwUboeI/hqdefault.jpg">
+    <div class="overlay"></div>
+  </div>
+  <div class="video-info">
+    <img class="channel-logo" src="profile6.jpg">
+    <div class="video-text">
+      <h4>
+Samay Raina - STILL ALIVE (Full Special)</h4>
+      <p>Samay Raina</p>
+      <p>60M views • 14 days ago</p>
+    </div>
+  </div>
+</div>
+
+
+
+
+          <div class="video-card" data-category="carry"
+onclick="goToVideo('-LIMVVfRp6Q', `INDIAN FOOD MAGIC | CARRYMINATI`, `CarryMinati`, 'profile7.jpg','54M views','3 years ago')">
+  <div class="thumbnail">
+    <img src="https://img.youtube.com/vi/-LIMVVfRp6Q/hqdefault.jpg">
+    <div class="overlay"></div>
+  </div>
+  <div class="video-info">
+    <img class="channel-logo" src="profile7.jpg">
+    <div class="video-text">
+      <h4>
+INDIAN FOOD MAGIC | CARRYMINATI</h4>
+      <p>CarryMinati</p>
+      <p>54M views • 3 years ago</p>
+    </div>
+  </div>
+</div>
+
+
+
+          <div class="video-card" data-category="tmkoc"
+onclick="goToVideo('YJQWo97-T6Q', `Gokuldham में कौन है Traitor? | Taarak Mehta Ka Ooltah Chashmah | Bhide's Plot Twist`, `Sony LIV`, 'profile8.jpg','593k views','8 days ago')">
+  <div class="thumbnail">
+    <img src="https://img.youtube.com/vi/YJQWo97-T6Q/hqdefault.jpg">
+    <div class="overlay"></div>
+  </div>
+  <div class="video-info">
+    <img class="channel-logo" src="profile8.jpg">
+    <div class="video-text">
+      <h4>
+Gokuldham में कौन है Traitor? | Taarak Mehta Ka Ooltah Chashmah | Bhide's Plot Twist</h4>
+      <p>Sony LIV</p>
+      <p>593k views • 8 days ago</p>
+    </div>
+  </div>
+</div>
+
+
+
+         <div class="video-card" data-category="sourav"
+onclick="goToVideo('WU_iA7BMpGA', `Makeup Challenge With Family 🤣 Avantika ko Kya Bana Diya`, `Sourav Joshi Vlogs`, 'profile12.jpg','6M views','2 days ago')">
+  <div class="thumbnail">
+    <img src="https://img.youtube.com/vi/WU_iA7BMpGA/hqdefault.jpg">
+    <div class="overlay"></div>
+  </div>
+  <div class="video-info">
+    <img class="channel-logo" src="profile12.jpg">
+    <div class="video-text">
+      <h4>
+Makeup Challenge With Family 🤣 Avantika ko Kya Bana Diya</h4>
+      <p>Sourav Joshi Vlogs</p>
+      <p>6M views • 2 days ago</p>
+    </div>
+  </div>
+</div>
+
+
+
+
+          <div class="video-card" data-category="bb"
+onclick="goToVideo('WqsI8wY42sM', `Dhindora 2 | Official Announcement | BB Ki Vines | @NetflixIndiaOfficial`, `BB Ki Vines`, 'profile9.jpg','11M views','2 month ago')">
+  <div class="thumbnail">
+    <img src="https://img.youtube.com/vi/WqsI8wY42sM/hqdefault.jpg">
+    <div class="overlay"></div>
+  </div>
+  <div class="video-info">
+    <img class="channel-logo" src="profile9.jpg">
+    <div class="video-text">
+      <h4>Dhindora 2 | Official Announcement | BB Ki Vines | @NetflixIndiaOfficial</h4>
+      <p>BB Ki Vines</p>
+      <p>11M views • 2 month ago</p>
+    </div>
+  </div>
+</div>
+
+
+
+
+          <div class="video-card" data-category="talk"
+onclick="goToVideo('s_PR8kBn73o', `Mia khalifa full interview!`, `BBC News India`, 'profile10.jpg','1B views','6 years ago')">
+  <div class="thumbnail">
+    <img src="https://img.youtube.com/vi/s_PR8kBn73o/hqdefault.jpg">
+    <div class="overlay"></div>
+  </div>
+  <div class="video-info">
+    <img class="channel-logo" src="profile10.jpg">
+    <div class="video-text">
+      <h4>
+Mia khalifa full interview!</h4>
+      <p>BBC News India</p>
+      <p>1B views • 6 years ago</p>
+    </div>
+  </div>
+</div>
+ 
+
+
+
+          <div class="video-card" data-category="talk"
+onclick="goToVideo('OcISVEh1jyw', `Priyanka Chopra on Self Confidence, Entrepreneurship, Family & Success | The Ranveer Show 256`, `BeerBiceps`, 'profile11.jpg','5M views','3 years ago')">
+  <div class="thumbnail">
+    <img src="https://img.youtube.com/vi/OcISVEh1jyw/hqdefault.jpg">
+    <div class="overlay"></div>
+  </div>
+  <div class="video-info">
+    <img class="channel-logo" src="profile11.jpg">
+    <div class="video-text">
+      <h4>
+Priyanka Chopra on Self Confidence, Entrepreneurship, Family & Success | The Ranveer Show 256</h4>
+      <p>BeerBiceps</p>
+      <p>5M views • 3 years ago</p>
+    </div>
+  </div>
+</div>
+
+
+
+    <div id="videoModal" class="modal">
+  <span class="close" onclick="closeVideo()">×</span>
+  <iframe id="videoFrame" src="" frameborder="0" allowfullscreen></iframe>
+</div>
+
+  </div>
+</div>
+
+</body>
+</html>

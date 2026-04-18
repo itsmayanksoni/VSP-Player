@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Watch</title>
+  <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  <link rel="stylesheet" href="watch.css">
+</head>
+
+<body>
+
+  <nav class="navbar">
+
+    <div class="nav-left">
+        <span class="menu-icon"><i class="fa-solid fa-bars"></i></span>
+        <div class="logo">
+            <i class="fa-solid fa-compact-disc"></i>
+            <span>VSP</span>
+        </div>
+    </div>
+
+    <div class="nav-center">
+        <div class="search-box">
+          <input type="text" placeholder="Search" class="search-bar">
+          <span class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></span>
+        </div>
+        <span class="mic-icon"><i class="fa-solid fa-microphone"></i></span>
+    </div>
+
+    <div class="nav-right">
+        <span class="bell-icon"><i class="fa-regular fa-bell"></i></span>
+        <img src="my photo.jpeg" class="profile">
+    </div>
+
+  </nav>
+
+  <div class="watch-container">
+
+    <div class="video-section">
+
+      <iframe id="player" frameborder="0" allowfullscreen></iframe>
+
+      <div class="video-title">WAKE UP CALL for 1st, 2nd year students</div>
+
+      <div class="channel-row">
+
+        <div class="channel-info">
+          <img src="profile1.jpg">
+          <div>
+            <strong>Apna College</strong><br>
+            <span>11M views • 1 month ago</span>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button>👍 Like</button>
+          <button>💬 Comment</button>
+          <button>🔗 Share</button>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="suggestions">
+
+      <div class="suggestion-card"
+        onclick="goToVideo('WqsI8wY42sM', `Dhindora 2 | Official Announcement | BB Ki Vines`, `BB Ki Vines`, 'profile9.jpg', '11M views', '2 month ago')">
+        <img src="https://img.youtube.com/vi/WqsI8wY42sM/hqdefault.jpg">
+        <div class="suggestion-info">
+          <p class="suggestion-title">Dhindora 2 | Official Announcement | BB Ki Vines</p>
+          <span class="suggestion-channel">BB Ki Vines</span>
+          <span class="suggestion-meta">11M views • 2 month ago</span>
+        </div>
+      </div>
+
+      <div class="suggestion-card"
+        onclick="goToVideo('LhpZJwUboeI', `Samay Raina - STILL ALIVE (Full Special)`, `Samay Raina`, 'profile6.jpg', '60M views', '14 days ago')">
+        <img src="https://img.youtube.com/vi/LhpZJwUboeI/hqdefault.jpg">
+        <div class="suggestion-info">
+          <p class="suggestion-title">Samay Raina - STILL ALIVE (Full Special)</p>
+          <span class="suggestion-channel">Samay Raina</span>
+          <span class="suggestion-meta">60M views • 14 days ago</span>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+
+    const videoId = params.get("video");
+    const title   = params.get("title");
+    const channel = params.get("channel");
+    const profile = params.get("profile");
+    const views   = params.get("views");
+    const time    = params.get("time");
+
+    if (videoId) {
+      document.getElementById("player").src = "https://www.youtube.com/embed/" + videoId;
+    }
+    if (title)   document.querySelector(".video-title").innerText = title;
+    if (channel) document.querySelector(".channel-info strong").innerText = channel;
+    if (views && time) document.querySelector(".channel-info span").innerText = views + " • " + time;
+    if (profile) document.querySelector(".channel-info img").src = profile;
+
+    function goToVideo(id, title, channel, profile, views, time) {
+      window.location.href =
+        "watch.html?video=" + id +
+        "&title="   + encodeURIComponent(title) +
+        "&channel=" + encodeURIComponent(channel) +
+        "&profile=" + encodeURIComponent(profile) +
+        "&views="   + encodeURIComponent(views) +
+        "&time="    + encodeURIComponent(time);
+    }
+  </script>
+
+</body>
+</html>

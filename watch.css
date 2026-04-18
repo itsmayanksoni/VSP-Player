@@ -1,0 +1,325 @@
+
+body {
+  background: #0f0f0f;
+  color: #fff;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  background: #0f0f0f;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 60px;
+  z-index: 1000;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: bold;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.logo i {
+  font-size: 21px;
+}
+
+.nav-center {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 500px;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  border: 1px solid #303030;
+  border-radius: 40px;
+  overflow: hidden;
+  background: #0f0f0f;
+  width: 100%;
+}
+
+.search-box:focus-within {
+  border: 1px solid #3ea6ff;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 8px 12px;
+  border: none;
+  outline: none;
+  background: #0f0f0f;
+  color: #fff;
+  font-size: 11px;
+}
+
+.search-icon {
+  width: 60px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #2f2f2f;
+  border-left: 1px solid #303030;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.search-icon:hover {
+  background: #3f3f3f;
+}
+
+.mic-icon {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #2f2f2f;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.2s;
+  font-size: 14px;
+}
+
+.mic-icon:hover {
+  background: #3f3f3f;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.menu-icon,
+.bell-icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.menu-icon i,
+.bell-icon i {
+  font-size: 20px;
+}
+
+.menu-icon:hover,
+.bell-icon:hover {
+  background: #2f2f2f; 
+}
+
+.menu-icon:active,
+.bell-icon:active { 
+  transform: scale(0.95); 
+}
+
+.profile {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.profile:hover {
+  box-shadow: 0 0 0 4px rgba(255,255,255,0.08);
+}
+
+.watch-container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  margin-top: 70px;
+}
+
+
+.video-section {
+  flex: 2;
+}
+
+.video-section iframe {
+  width: 100%;
+  height: 450px;
+  border-radius: 10px;
+}
+
+.video-title {
+  margin-top: 10px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.channel-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.channel-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.channel-info img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+}
+
+.channel-info div {
+  font-size: 14px;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.actions button {
+  background: #222;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 20px;
+  color: #fff;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.actions button:hover { 
+  background: #333; 
+}
+
+.suggestions {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.suggestion-card {
+  display: flex;
+  gap: 10px;
+  cursor: pointer;
+  align-items: flex-start;
+}
+
+.suggestion-card img {
+  width: 160px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.suggestion-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.suggestion-title {
+  font-size: 14px;
+  font-weight: 500;
+  margin: 0 0 4px 0;
+  line-height: 1.3;
+}
+
+.suggestion-channel,
+.suggestion-meta {
+  font-size: 12px;
+  color: #aaa;
+}
+
+
+@media (max-width: 768px) {
+  .nav-center {
+    width: 250px;
+  }
+}
+
+
+@media (max-width: 600px) {
+
+  .nav-center {
+    width: 160px;
+  }
+
+  .mic-icon {
+    display: none;
+  }
+
+  
+  .watch-container {
+    flex-direction: column;
+    padding: 12px;
+  }
+
+  
+  .video-section iframe {
+    height: 220px;
+    border-radius: 0;
+  }
+
+  .video-title {
+    font-size: 15px;
+  }
+
+
+  .channel-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+
+  .suggestions {
+    width: 100%;
+    margin-top: 10px;
+  }
+
+
+  .suggestion-card {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .suggestion-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+  }
+
+  .suggestion-info {
+    gap: 3px;
+  }
+
+  .suggestion-title {
+    font-size: 13px;
+  }
+}
